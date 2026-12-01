@@ -50,10 +50,10 @@ const toggleNav = evt => {
     }
 }
 const openNav = evt => {
-    navWrapper.style.visibility = 'hidden';
+    navWrapper.style.visibility = 'visible';
 };
 const closeNav = evt => {
-    navWrapper.style.visibility = 'visible';
+    navWrapper.style.visibility = 'hidden';
 };
 const focusTrapNav = (e) => {
     // TODO: apply focus trap to all direct children of body other than navbar
