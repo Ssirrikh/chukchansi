@@ -430,7 +430,7 @@ class WordsearchController {
     get dim () {
         return this.grid.settings.dim || 0;
     }
-    print () { if (this.grid.print) this.grid.print(); }
+    print () { if (this.grid?.print) this.grid.print(); }
     // gamestate queries
     get numFound () {
         let n = 0;
